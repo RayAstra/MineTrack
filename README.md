@@ -6,8 +6,8 @@ This repository is the **public support hub** for MineTrack. It holds the issue 
 
 ## Links
 
-- Invite MineTrack: [INVITE_LINK](https://discord.com/oauth2/authorize?client_id=1341803135278125076)
-- Support server: [SUPPORT_SERVER_LINK]
+- Invite MineTrack: [INVITE](https://discord.com/oauth2/authorize?client_id=1341803135278125076)
+- Support server: [SUPPORT SERVER](https://discord.com/invite/pDPJ92VVv8)
 - Privacy Policy: [PRIVACY.md](PRIVACY.md)
 - Terms of Use: [TERMS.md](TERMS.md)
 
