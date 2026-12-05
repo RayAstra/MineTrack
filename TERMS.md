@@ -31,5 +31,5 @@ We may limit or remove access for servers or users who break these terms. We may
 
 ## Contact
 
-- Support server: [SUPPORT_SERVER_LINK]
-- Email: [CONTACT_EMAIL]
+- Support server: https://discord.com/invite/pDPJ92VVv8
+- Email: support@rayverse.online
