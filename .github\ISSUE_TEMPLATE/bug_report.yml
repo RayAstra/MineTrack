@@ -1,0 +1,66 @@
+name: Bug report
+description: Something in MineTrack is not working as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Please do not include bot tokens, passwords or private keys.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem in a few sentences.
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command or button used
+      placeholder: "/track, /stats, Refresh button, ..."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run ...
+        2. Choose ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Reference ID (if the bot showed one)
+      description: Short code from the error message, for example A7F3K2.
+  - type: input
+    id: server-address
+    attributes:
+      label: Minecraft server address (optional)
+      description: Only if it is a public server and relevant to the problem.
+  - type: input
+    id: when
+    attributes:
+      label: When did it happen? (date, time and timezone)
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots (optional)
+      description: Drag and drop images here. Hide any private information first.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and the changelog.
+          required: true
+        - label: I did not include any token, password or private key.
+          required: true

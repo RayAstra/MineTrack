@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question or get quick help
+    url: "[SUPPORT_SERVER_LINK]"
+    about: For setup help and general questions, the support server is the fastest option.
+  - name: Report a security problem
+    url: "https://github.com/[GITHUB_OWNER]/[REPO_NAME]/blob/main/SECURITY.md"
+    about: Please do not open a public issue for security problems.
+  - name: Privacy Policy
+    url: "https://github.com/[GITHUB_OWNER]/[REPO_NAME]/blob/main/PRIVACY.md"
+    about: How MineTrack handles data.
