@@ -6,11 +6,10 @@ This repository is the **public support hub** for MineTrack. It holds the issue 
 
 ## Links
 
-- Invite MineTrack: [INVITE_LINK]
+- Invite MineTrack: [INVITE_LINK](https://discord.com/oauth2/authorize?client_id=1341803135278125076)
 - Support server: [SUPPORT_SERVER_LINK]
 - Privacy Policy: [PRIVACY.md](PRIVACY.md)
 - Terms of Use: [TERMS.md](TERMS.md)
-- Changelog: [CHANGELOG.md](CHANGELOG.md)
 
 ## Getting help
 
@@ -28,4 +27,4 @@ Found a security problem? Please do not open a public issue. See [SECURITY.md](S
 
 MineTrack is closed-source software. This repository contains no source code, and pull requests are not accepted. Feedback and feature ideas are welcome through issues.
 
-Copyright (c) 2026 [OWNER_NAME]. All rights reserved.
+Copyright (c) 2026 Ray. All rights reserved.
