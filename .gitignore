@@ -1,0 +1,10 @@
+# This repository is documentation only. Never commit bot code or secrets here.
+*.py
+*.db
+*.sqlite*
+.env
+.env.*
+*.pyc
+__pycache__/
+*.zip
+*.log
