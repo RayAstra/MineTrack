@@ -67,5 +67,5 @@ We may update this policy. The effective date above will change, and significant
 
 ## Contact
 
-- Support server: [SUPPORT_SERVER_LINK]
-- Email: [CONTACT_EMAIL]
+- Support server: https://discord.com/invite/pDPJ92VVv8
+- Email: support@rayverse.online
